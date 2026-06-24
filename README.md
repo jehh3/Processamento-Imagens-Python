@@ -1,9 +1,9 @@
-````md
+````md id="g7l1aq"
 # 🖼️ Processamento de Imagens com Python
 
-Projeto desenvolvido em Python para processamento e análise de imagens digitais utilizando as bibliotecas Pillow, OpenCV, NumPy e Matplotlib.
+Projeto desenvolvido em Python para processamento e análise de imagens digitais.
 
-O objetivo do projeto é aplicar diferentes técnicas de manipulação e processamento de imagens, permitindo visualizar transformações e análises em uma única interface gráfica.
+Utilizando as bibliotecas Pillow, OpenCV, NumPy e Matplotlib, o sistema aplica técnicas fundamentais de manipulação e processamento de imagens, permitindo análise visual e transformação digital.
 
 ---
 
@@ -30,7 +30,7 @@ O sistema realiza as seguintes operações:
 
 ---
 
-## 📷 Resultados Gerados
+## 🖥️ Resultados Gerados
 
 Após o processamento, o sistema exibe:
 
@@ -48,8 +48,8 @@ Após o processamento, o sistema exibe:
 ## 📂 Estrutura do Projeto
 
 ```bash
-Processamento-Imagens-Python/
-│── praticapillow.ipynb
+processamento-imagens/
+│── processamento_imagens.ipynb
 │── photo.jpg
 │── README.md
 ````
@@ -58,35 +58,35 @@ Processamento-Imagens-Python/
 
 ## ▶️ Como Executar
 
-1. Clone o repositório:
+Clone o repositório:
 
-```bash
+```bash id="h0m3l4"
 git clone <link-do-repositorio>
 ```
 
-2. Instale as dependências:
+Instale as dependências:
 
-```bash
+```bash id="83otgh"
 pip install pillow opencv-python numpy matplotlib
 ```
 
-3. Execute o notebook Jupyter:
+Execute o Jupyter Notebook:
 
-```bash
+```bash id="ok3h2c"
 jupyter notebook
 ```
 
-4. Abra o arquivo:
+Abra o arquivo:
 
-```bash
-praticapillow.ipynb
+```bash id="3u4iux"
+processamento_imagens.ipynb
 ```
 
 ---
 
-## 🎯 Objetivo Acadêmico
+## 🎯 Objetivo
 
-Este projeto foi desenvolvido como atividade prática da disciplina de Computação Aplicada, com foco em processamento de imagens utilizando Python.
+Este projeto foi desenvolvido com o objetivo de aplicar conceitos de processamento digital de imagens utilizando Python, explorando técnicas de manipulação, análise e visualização de dados visuais.
 
 ---
 
